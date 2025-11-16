@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tariq Ahmed Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+    margin: 0;
+    padding: 0;
+    }
+ body{
+    background-color: rgb(0,0,33);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+ }
+ nav{
+    display: flex;
+    justify-content:  space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(18, 18, 66);
+ }
+ nav ul{
+  display: flex;
+  justify-content: center;
+ }
+ nav ul li{
+    list-style: none;
+    margin: 0 23px;
+ }
+ .left{
+  font-size: 1.5rem;
+ }
+ .firstsection {
+  display: flex; 
+  justify-content: space-around;
+  align-items: center;
+  margin: 120px 0;
+  gap: 20px;
+ }
+ .firstsection > div{
+   width: 45%;
+  ;
+   padding: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 200px;
+ }
+ .leftsection {
+  font-size: 2rem;
+ }
+ .leftsection .greeting{
+  font-size: 2rem;
+  font-weight: 600;
+}
+ .leftsection .subtitle{
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 4px;
+  color: rgba(255,255,255,0.95);
+  text-align: center;
+}
+ .leftsection .typed{
+  font-size: 2rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(165,101,224,0.6);
+  text-decoration-thickness: 2px;
+}
+ .cursor{
+  display: inline-block;
+  width: 10px;
+  margin-left: 6px;
+  color: rgba(165,101,224,0.95);
+  animation: blink 1s steps(2,end) infinite;
+}
+ .leftsection .typed2{
+  font-size: 2rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(165,101,224,0.6);
+  text-decoration-thickness: 2px;
+}
+ .cursor2{
+  display: none;
+  width: 10px;
+  margin-left: 6px;
+  color: rgba(165,101,224,0.95);
+  animation: blink 1s steps(2,end) infinite;
+}
+ @keyframes blink{50%{opacity:0}}
+ .right.section img {
+  width: 100%;
+  height: auto;
+ }
+ .purple{
+  color: rgb(165, 101, 224);
+ }
+ .firstsection > div{
+   width: 45%;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+   align-items: center;
+   justify-content: center;
+   min-height: 200px;
+ }
+ nav ul li a{
+    text-decoration: none;
+    color: white;
+    margin: 0 23px;
+ } 
+ nav ul li a:hover{
+    color: rgb(165, 101, 224);
+    transition: 0.3s;
+    font-size:1.04rem;
+ }
+ #element {
+  color: lavender;
+ }
+ .secondSection {
+    width: 80vw;
+    height: 80vh;
+    margin: auto;
+ }
+ main hr {
+   border: 0;
+   height: 1.2px;
+   margin: 40px 84px;
+   background: #9c97f1;
+  }
+  .secondSection h1 {
+    font-size: 1.9rem;
+  }
+  .text-grey {
+    color: gray;
+  }
+  .secondSection .box {
+    width: 100%;
+    height: 2px;
+    margin: 56px 0;
+    background: white;
+    display: flex;
+  }
+  .secondSection .box .column{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-right: 40px;
+  }
+  .secondSection .vertical {
+    height: 93px;
+    width: 1px;
+    background-color: white;
+    
+    margin: 0 100px;
+  }
+  .vertical-title{
+    position: relative;
+  
+    top: 75px;
+    width: 150px;
+  
+  }
+  .vertical-desc{
+     position: relative;
+  }
+  .image-top{
+    width: 23px;
+    position: relative;
+    top: -32px;
+    left: -9px;
+     
+  }
+  footer{
+    background-color: rgb(42, 30, 51);
+  }
+  .footer{
+    display: flex;
+    padding: 23px 122px;
+    justify-content: space-evenly;
+  }
+  .footer ul {
+    list-style: none;
+  }
+  .footer > div{
+    width: 223px;
+  }
+  footer .footer-rights {
+    text-align: center;
+    color: grey;
+    padding: 12px 0;
+  }
+  .leftsection .btn{
+    padding:12px;
+  }
+  .leftsection button{
+    padding: 50px 0;
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="left">Tariq's Portfolio</div>
+      <div class="right">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/">About</a></li>
+          <li><a href="/">Services</a></li>
+          <li><a href="/">Projects</a></li>
+          <li><a href="/">Contact</a></li>
+          <li><a href="/">Contact me</a></li>
+        </ul>
+      </div>
+    </nav>
+    </header>
+    <main>
+    <script>
+      // Typing effect: first line ('Web Developer'), then second line ('Chess enthusiast')
+      document.addEventListener('DOMContentLoaded', function(){
+        const text1 = 'Web Developer';
+        const text2 = 'Android Developer';
+        const el1 = document.querySelector('.typed');
+        const cursor1 = document.querySelector('.cursor');
+        const el2 = document.querySelector('.typed2');
+        const cursor2 = document.querySelector('.cursor2');
+        if(!el1) return;
+        let i = 0, j = 0;
+        const speed = 90; // ms per character
+        function type1(){
+          if(i < text1.length){
+            el1.textContent += text1.charAt(i);
+            i++;
+            setTimeout(type1, speed);
+          } else {
+            // move cursor to second line after a short pause
+            if(cursor1) cursor1.style.display = 'none';
+            if(cursor2) cursor2.style.display = 'inline-block';
+            setTimeout(type2, 300);
+          }
+        }
+        function type2(){
+          if(!el2) return;
+          if(j < text2.length){
+            el2.textContent += text2.charAt(j);
+            j++;
+            setTimeout(type2, speed);
+          } else {
+            if(cursor2) cursor2.style.display = 'none';
+          }
+        }
+        // start typing after a short delay
+        setTimeout(type1, 300);
+      });
+    </script>
+      <section class="firstsection">
+        <div class="leftsection">
+          <div class="greeting">Hi, I'm <span class="purple">Tariq Ahmed</span></div>
+          <p class="subtitle">HTML DEVELOPER</p>
+          <p class="subtitle">I am a passionate <span class="typed" aria-live="polite"></span><span class="cursor">|</span></p>
+          <p class="subtitle"><span class="typed2" aria-live="polite"></span><span class="cursor2">|</span></p>
+        </div>
+        <div class="button">
+        <button class="btn" style="background: #9395d6; font-size :20px; border-radius:6px;  cursor:pointer; border: 2px solid white; ">Download Resume </button>
+        <button class="btn" style="background: white; font-size :20px; border-radius:6px; cursor : pointer; border: 2px-solid-white">Visit Github</button>
+        </div>
+        <div class="right section">
+          <img src="devop.png" alt="Developer Image">
+        </div>
+
+      </section>
+      <hr>
+      <section class="secondSection">
+        <span class="text-grey">What I have done so far</span>
+        <h1>Past Experience</h1>
+        <div class="box">
+          <div class="column">
+            <div class="vertical">
+              <img class="image-top" src="devlop.png" alt="">
+            </div>
+            <div class="vertical">
+        
+            </div>
+          </div>
+          <div class="vertical-desc">
+           My tech journey started with curiosity and a willingness to learn from scratch. I began with the fundamentals of web development — HTML, CSS, and JavaScript — gradually understanding how websites are structured, styled, and brought to life with interactivity. As I built small projects, my confidence grew, and I learned how each technology plays its own role in creating smooth user experiences. This early phase shaped my problem-solving mindset and helped me realize how much I enjoy turning ideas into functional web pages. From there, I kept expanding my skills, exploring backend development, frameworks, databases, and even building full-stack projects for college and hackathons.
+          </div>
+          <div class="vertical-title"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer">        
+<div class="footer-first">
+  <h3>Tariq's Developer Portfolio</h3>
+</div>
+<div class="footer-second">
+  <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Services</li>
+    <li>Contact</li>
+  </ul>
+</div>
+
+</div>
+      </div>
+      <div class="footer-rights">
+        www.Tariq's_Portfolio.com | All rights reserved
+      </div>
+    </footer>
+    
+</body>
+</html>
